@@ -30,6 +30,16 @@
 ---
 
 ### Performance Marketing Blog
+- [Who Is Affan Runs Ads (Muhammad Affan Khan)? Systems, Results & Philosophy](https://affanrunsads.work/blog-who-is-affan-runs-ads.html)
+- [What Is a Good ROAS for E-Commerce? Break-Even Formula & Benchmarks](https://affanrunsads.work/blog-what-is-a-good-roas-ecommerce.html)
+- [Advantage+ Shopping Campaigns (ASC+) vs Manual Meta Ads: When to Use Each](https://affanrunsads.work/blog-advantage-plus-vs-manual-meta-ads.html)
+- [Why Your Meta Ads ROAS Suddenly Dropped (7-Step Diagnostic Checklist)](https://affanrunsads.work/blog-why-meta-roas-dropped-troubleshooting.html)
+- [Broad Targeting vs Lookalikes vs Interest Targeting on Meta Ads](https://affanrunsads.work/blog-broad-vs-interest-vs-lookalike-targeting.html)
+- [Meta Ads Metrics That Actually Matter: Hook Rate, Hold Rate, CTR & MER](https://affanrunsads.work/blog-meta-ads-metrics-hook-rate-hold-rate.html)
+- [How to Fix Low Event Match Quality (EMQ) in Meta Pixel & CAPI](https://affanrunsads.work/blog-how-to-fix-event-match-quality-capi.html)
+- [How Many New Ads Should You Launch Per Week? Creative Velocity by Spend](https://affanrunsads.work/blog-how-many-new-ads-per-week-creative-velocity.html)
+- [How to Hire a Meta Ads Specialist in Pakistan: 10 Questions, Red Flags & Pricing](https://affanrunsads.work/blog-how-to-hire-meta-ads-specialist-pakistan.html)
+- [Meta Ads for SaaS & High-Intent Lead Generation: Lowering CPL Without Junk Leads](https://affanrunsads.work/blog-meta-ads-for-saas-lead-generation.html)
 - [How to Scale Campaigns Without Skyrocketing CPA](https://affanrunsads.work/blog-scaling-meta-ads.html)
 - [CBO vs ABO Strategies for E-Commerce](https://affanrunsads.work/blog-cbo-vs-abo.html)
 - [Framework for Continuous Creative Testing](https://affanrunsads.work/blog-creative-testing.html)
