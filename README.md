@@ -2,6 +2,12 @@
 
 **Meta Ads Specialist & Performance Marketer** helping e-commerce, SaaS, Cash-on-Delivery (COD), and digital brands scale profitably through full-funnel paid acquisition, creative testing, and server-side Conversions API (CAPI) tracking.
 
+📍 **Based in:** Karachi, Pakistan (serving global clients)
+
+🏆 **Recognition:** Awarded at the *Future Of Digital Marketing And Content* summit in Karachi
+
+📊 **Client Scope:** Managing 20+ Meta Business portfolios & client ad accounts (many under signed NDAs; campaign screenshots & voice reviews available on the Testimonials page)
+
 🌐 **Official Website:** [https://affanrunsads.work](https://affanrunsads.work/)
 
 ---
