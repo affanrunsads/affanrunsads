@@ -29,6 +29,7 @@
 - [About Muhammad Affan Khan](https://affanrunsads.work/about.html)
 - [Case Studies & Audits](https://affanrunsads.work/case-studies.html)
 - [Services & Scaling Packages](https://affanrunsads.work/services.html)
+- [Free 2-Min Meta Ads Audit & Consultation Tool](https://affanrunsads.work/audit.html)
 - [Interactive Campaign Simulator & ROAS Planner](https://affanrunsads.work/simulator.html)
 - [Hands-On Meta Ads Mentorship](https://affanrunsads.work/mentorship.html)
 - [Client Testimonials & Results](https://affanrunsads.work/testimonials.html)
@@ -68,4 +69,5 @@
 - **Website:** [affanrunsads.work](https://affanrunsads.work/)
 - **Instagram:** [@affanrunsads](https://www.instagram.com/affanrunsads/)
 - **LinkedIn:** [Muhammad Affan Khan](https://pk.linkedin.com/in/muhammadaffankhan01)
+- **WhatsApp:** [+92 330 2617263 (03302617263)](https://wa.me/923302617263)
 - **Email:** [affanrunsads@gmail.com](mailto:affanrunsads@gmail.com)
