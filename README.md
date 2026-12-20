@@ -25,6 +25,7 @@
 
 ### Explore My Work & Free Tools
 - [Portfolio & Overview](https://affanrunsads.work/)
+- [Meta Ads Expert in Karachi & Pakistan](https://affanrunsads.work/meta-ads-expert-karachi.html)
 - [About Muhammad Affan Khan](https://affanrunsads.work/about.html)
 - [Case Studies & Audits](https://affanrunsads.work/case-studies.html)
 - [Services & Scaling Packages](https://affanrunsads.work/services.html)
@@ -36,6 +37,11 @@
 ---
 
 ### Performance Marketing Blog
+- [How Much Do Facebook & Meta Ads Cost in Pakistan? (Pricing, Budgets & Retainer Rates)](https://affanrunsads.work/blog-facebook-ads-cost-pricing-pakistan.html)
+- [Facebook Ad Account Disabled or Restricted in Pakistan? Recovery & Business Manager Guide](https://affanrunsads.work/blog-facebook-ad-account-disabled-restricted-pakistan.html)
+- [Meta Ads for Shopify, E-Commerce & Clothing Brands in Pakistan (Catalog, Retargeting & ASC+)](https://affanrunsads.work/blog-meta-ads-shopify-clothing-brands-pakistan.html)
+- [WhatsApp & Facebook Lead Ads in Karachi: Playbook for Real Estate, Clinics, Restaurants & Schools](https://affanrunsads.work/blog-whatsapp-lead-ads-real-estate-clinics-karachi.html)
+- [Why Your Facebook Ads Are Not Delivering or Converting in Pakistan (Audit Guide)](https://affanrunsads.work/blog-facebook-ads-not-delivering-not-converting-pakistan.html)
 - [Who Is Affan Runs Ads (Muhammad Affan Khan)? Systems, Results & Philosophy](https://affanrunsads.work/blog-who-is-affan-runs-ads.html)
 - [What Is a Good ROAS for E-Commerce? Break-Even Formula & Benchmarks](https://affanrunsads.work/blog-what-is-a-good-roas-ecommerce.html)
 - [Advantage+ Shopping Campaigns (ASC+) vs Manual Meta Ads: When to Use Each](https://affanrunsads.work/blog-advantage-plus-vs-manual-meta-ads.html)
